@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/bg_dark">
+
+    <EditText
+        android:id="@+id/etAdminMovieTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tên phim"
+        android:textColor="@color/white"
+        android:textColorHint="@color/text_secondary"
+        android:background="@drawable/bg_input_dark"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etAdminMovieGenre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Thể loại"
+        android:textColor="@color/white"
+        android:textColorHint="@color/text_secondary"
+        android:background="@drawable/bg_input_dark"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etAdminMoviePrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Giá vé (vd: 100.000đ)"
+        android:textColor="@color/white"
+        android:textColorHint="@color/text_secondary"
+        android:background="@drawable/bg_input_dark"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etAdminMovieImage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Tên file ảnh (vd: poster_maxo)"
+        android:textColor="@color/white"
+        android:textColorHint="@color/text_secondary"
+        android:background="@drawable/bg_input_dark"
+        android:padding="12dp"
+        android:layout_marginBottom="8dp"/>
+
+</LinearLayout>

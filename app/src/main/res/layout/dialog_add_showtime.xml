@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/bg_dark">
+
+    <EditText
+        android:id="@+id/etNewShowtime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="T6, 13/06 · 10:00 · IMAX"
+        android:textColor="@color/white"
+        android:textColorHint="@color/text_secondary"
+        android:background="@drawable/bg_input_dark"
+        android:padding="12dp" />
+
+</LinearLayout>

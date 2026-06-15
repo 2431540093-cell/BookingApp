@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CinemaTicketBooking</string>
+    <string name="price_from">Giá từ %1$s</string>
+    <string name="coming_soon_btn">Sắp ra mắt</string>
+</resources>

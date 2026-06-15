@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AndroidManifest.xml — thêm 2 activity mới vào <application> -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="CinéPlex"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CinemaDark">
+
+        <activity android:name=".activity.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".activity.RegisterActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".activity.MainActivity" />
+        <activity android:name=".activity.MovieDetailActivity" />
+        <activity android:name=".activity.SeatSelectionActivity" />
+
+        <!-- MỚI -->
+        <activity android:name=".activity.PaymentActivity" />
+        <activity android:name=".activity.BookingSuccessActivity" />
+        <activity android:name=".activity.AdminMainActivity" />
+        <activity android:name=".activity.AdminShowtimeActivity" />
+        <activity android:name=".activity.AdminBookingActivity" />
+        <activity android:name=".activity.AdminUserActivity" />
+        <activity android:name=".activity.BookingDetailActivity" />
+        <activity android:name=".activity.UserDetailActivity" />
+        <activity android:name=".activity.UserBookingHistoryActivity" />
+        <activity android:name=".activity.AllMoviesActivity" />
+
+    </application>
+</manifest>

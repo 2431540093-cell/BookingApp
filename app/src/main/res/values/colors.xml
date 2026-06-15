@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0D0D0D</color>
+    <color name="bg_card">#1A1A2E</color>
+    <color name="bg_surface">#16213E</color>
+    <color name="accent_gold">#F5C518</color>
+    <color name="accent_gold_dark">#D4A017</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="seat_available">#2A2A4A</color>
+    <color name="seat_selected">#F5C518</color>
+    <color name="seat_reserved">#444444</color>
+    <color name="seat_vip">#7B2FBE</color>
+    <color name="tag_action">#E53935</color>
+    <color name="tag_horror">#6A1B9A</color>
+    <color name="tag_scifi">#0277BD</color>
+    <color name="white">#FFFFFF</color>
+</resources>
